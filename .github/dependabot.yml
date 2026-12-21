@@ -54,4 +54,4 @@ updates:
       - dependency-name: "*"
         update-types:
           ["version-update:semver-major", "version-update:semver-minor"]
-      - dependency-name: ghcr.io/astral-sh/uv
+      - dependency-name: astral-sh/uv
