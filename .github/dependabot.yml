@@ -41,8 +41,8 @@ updates:
 
   # Base images, pinned by digest: each rebuild of a tag (runtime or OS security
   # fixes) comes as a PR. Minor/major upgrades are done by hand. backend/ is
-  # synced from python-copier-template, which bumps the same digest; the uv
-  # builder image follows the template's uv version.
+  # synced from python-copier-template, so the next sync may undo its PRs here;
+  # the uv builder image follows the template's uv version.
   - package-ecosystem: docker
     directories: ["/backend", "/frontend"]
     schedule:
@@ -54,4 +54,4 @@ updates:
       - dependency-name: "*"
         update-types:
           ["version-update:semver-major", "version-update:semver-minor"]
-      - dependency-name: ghcr.io/astral-sh/uv
+      - dependency-name: astral-sh/uv
